@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [api-data:/data]
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "src/seller_ai/dashboard.py", "--server.address=0.0.0.0", "--server.headless=true"]
+    ports: ["127.0.0.1:8501:8501"]
+    volumes: [dashboard-data:/data]
+volumes:
+  api-data: {}
+  dashboard-data: {}

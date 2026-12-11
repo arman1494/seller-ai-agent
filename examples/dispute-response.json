@@ -1,0 +1,299 @@
+{
+  "session_id": "7af0262e-4c8c-4f26-ad89-64e01d344b56",
+  "notice": "Synthetic demonstration data and marketplace policies. Advisory use only.",
+  "mode": "offline",
+  "category": "dispute",
+  "assessment": {
+    "decision": "REQUEST_EVIDENCE",
+    "relevant_facts": [
+      "ORD-1001 was delivered 35 days ago for EUR 1200.",
+      "Unit shuts down during use."
+    ],
+    "applicable_policies": [
+      "returns.md#p1-0",
+      "defects.md#p1-0",
+      "complaints.md#p1-0"
+    ],
+    "missing_information": [
+      "A verified photo or diagnostic report documenting the fault."
+    ],
+    "supporting_sources": [
+      "get_order",
+      "get_customer_complaint",
+      "returns.md#p1-0",
+      "defects.md#p1-0",
+      "complaints.md#p1-0"
+    ],
+    "brief_justification": "The defect exception applies for assessment, but the fault still needs verification.",
+    "recommended_actions": [
+      "Request a photo or diagnostic report from the buyer."
+    ]
+  },
+  "sources": [
+    {
+      "source": "returns.md#p1-0",
+      "file": "returns.md",
+      "page": 1,
+      "title": "Standard returns",
+      "text": "A buyer may request a standard return within 30 days of delivery, including day 30. After that window a change-of-mind return may be declined. Check the defective product exception before declining a fault claim.",
+      "score": 0.5522
+    },
+    {
+      "source": "defects.md#p1-0",
+      "file": "defects.md",
+      "page": 1,
+      "title": "Defective product exception",
+      "text": "A reported defect within 90 days of delivery qualifies for assessment outside the standard return window. Request a diagnostic report or a clear photo of the fault. With verified evidence, offer the buyer a refund or replacement according to their preference. Refer later claims for warranty review.",
+      "score": 0.3364
+    },
+    {
+      "source": "complaints.md#p1-0",
+      "file": "complaints.md",
+      "page": 1,
+      "title": "Customer complaint evidence",
+      "text": "Record the order identifier, buyer description of the fault and requested remedy. A description alone does not verify a defect. Request a clear photo or diagnostic report before recommending a defect remedy.",
+      "score": 0.4826
+    },
+    {
+      "source": "protection.md#p1-0",
+      "file": "protection.md",
+      "page": 1,
+      "title": "Seller protection",
+      "text": "Keep tracking, dispatch scans and buyer correspondence for a shipping dispute. Submit this evidence for human review if delivery is contested.",
+      "score": 0.142
+    }
+  ],
+  "history": [
+    {
+      "tool": "get_order",
+      "arguments": {
+        "order_id": "ORD-1001"
+      },
+      "ok": true,
+      "observation": {
+        "id": "ORD-1001",
+        "days_since_delivery": 35,
+        "price": 1200,
+        "sku": "LAPTOP"
+      }
+    },
+    {
+      "tool": "get_customer_complaint",
+      "arguments": {
+        "order_id": "ORD-1001"
+      },
+      "ok": true,
+      "observation": {
+        "id": "ORD-1001",
+        "defect": true,
+        "verified": false,
+        "preference": "refund",
+        "description": "Unit shuts down during use.",
+        "evidence": null
+      }
+    },
+    {
+      "tool": "search_marketplace_policies",
+      "arguments": {
+        "query": "standard returns window"
+      },
+      "ok": true,
+      "observation": {
+        "passages": [
+          {
+            "source": "returns.md#p1-0",
+            "file": "returns.md",
+            "page": 1,
+            "title": "Standard returns",
+            "text": "A buyer may request a standard return within 30 days of delivery, including day 30. After that window a change-of-mind return may be declined. Check the defective product exception before declining a fault claim.",
+            "score": 0.5522
+          },
+          {
+            "source": "defects.md#p1-0",
+            "file": "defects.md",
+            "page": 1,
+            "title": "Defective product exception",
+            "text": "A reported defect within 90 days of delivery qualifies for assessment outside the standard return window. Request a diagnostic report or a clear photo of the fault. With verified evidence, offer the buyer a refund or replacement according to their preference. Refer later claims for warranty review.",
+            "score": 0.3364
+          }
+        ]
+      }
+    },
+    {
+      "tool": "search_marketplace_policies",
+      "arguments": {
+        "query": "customer complaint evidence"
+      },
+      "ok": true,
+      "observation": {
+        "passages": [
+          {
+            "source": "complaints.md#p1-0",
+            "file": "complaints.md",
+            "page": 1,
+            "title": "Customer complaint evidence",
+            "text": "Record the order identifier, buyer description of the fault and requested remedy. A description alone does not verify a defect. Request a clear photo or diagnostic report before recommending a defect remedy.",
+            "score": 0.4826
+          },
+          {
+            "source": "protection.md#p1-0",
+            "file": "protection.md",
+            "page": 1,
+            "title": "Seller protection",
+            "text": "Keep tracking, dispatch scans and buyer correspondence for a shipping dispute. Submit this evidence for human review if delivery is contested.",
+            "score": 0.142
+          }
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "decision": "REQUEST_EVIDENCE",
+      "relevant_facts": [
+        "ORD-1001 was delivered 35 days ago for EUR 1200.",
+        "Unit shuts down during use."
+      ],
+      "applicable_policies": [
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "missing_information": [
+        "A verified photo or diagnostic report documenting the fault."
+      ],
+      "supporting_sources": [
+        "get_order",
+        "get_customer_complaint",
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "brief_justification": "The defect exception applies for assessment, but the fault still needs verification.",
+      "recommended_actions": [
+        "Request a photo or diagnostic report from the buyer."
+      ]
+    },
+    {
+      "decision": "REQUEST_EVIDENCE",
+      "relevant_facts": [
+        "ORD-1001 was delivered 35 days ago for EUR 1200.",
+        "Unit shuts down during use."
+      ],
+      "applicable_policies": [
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "missing_information": [
+        "A verified photo or diagnostic report documenting the fault."
+      ],
+      "supporting_sources": [
+        "get_order",
+        "get_customer_complaint",
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "brief_justification": "The defect exception applies for assessment, but the fault still needs verification.",
+      "recommended_actions": [
+        "Request a photo or diagnostic report from the buyer."
+      ]
+    },
+    {
+      "decision": "REQUEST_EVIDENCE",
+      "relevant_facts": [
+        "ORD-1001 was delivered 35 days ago for EUR 1200.",
+        "Unit shuts down during use."
+      ],
+      "applicable_policies": [
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "missing_information": [
+        "A verified photo or diagnostic report documenting the fault."
+      ],
+      "supporting_sources": [
+        "get_order",
+        "get_customer_complaint",
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "brief_justification": "The defect exception applies for assessment, but the fault still needs verification.",
+      "recommended_actions": [
+        "Request a photo or diagnostic report from the buyer."
+      ]
+    },
+    {
+      "decision": "REQUEST_EVIDENCE",
+      "relevant_facts": [
+        "ORD-1001 was delivered 35 days ago for EUR 1200.",
+        "Unit shuts down during use."
+      ],
+      "applicable_policies": [
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "missing_information": [
+        "A verified photo or diagnostic report documenting the fault."
+      ],
+      "supporting_sources": [
+        "get_order",
+        "get_customer_complaint",
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "brief_justification": "The defect exception applies for assessment, but the fault still needs verification.",
+      "recommended_actions": [
+        "Request a photo or diagnostic report from the buyer."
+      ]
+    },
+    {
+      "decision": "REQUEST_EVIDENCE",
+      "relevant_facts": [
+        "ORD-1001 was delivered 35 days ago for EUR 1200.",
+        "Unit shuts down during use."
+      ],
+      "applicable_policies": [
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "missing_information": [
+        "A verified photo or diagnostic report documenting the fault."
+      ],
+      "supporting_sources": [
+        "get_order",
+        "get_customer_complaint",
+        "returns.md#p1-0",
+        "defects.md#p1-0",
+        "complaints.md#p1-0"
+      ],
+      "brief_justification": "The defect exception applies for assessment, but the fault still needs verification.",
+      "recommended_actions": [
+        "Request a photo or diagnostic report from the buyer."
+      ]
+    }
+  ],
+  "vote": {
+    "counts": {
+      "REQUEST_EVIDENCE": 5
+    },
+    "requested": 5,
+    "failed": 0,
+    "agreement": 1.0,
+    "resolved": true
+  },
+  "validation_errors": [],
+  "errors": [],
+  "metrics": {
+    "latency_ms": 64.4,
+    "model_calls": 0,
+    "input_tokens": null,
+    "output_tokens": null
+  }
+}

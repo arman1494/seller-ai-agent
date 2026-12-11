@@ -1,0 +1,40 @@
+{
+  "build": [
+    {
+      "order": "ORD-1001",
+      "question": "Review the defective laptop claim on ORD-1001."
+    }
+  ],
+  "held_out": [
+    {
+      "order": "ORD-1004",
+      "question": "A buyer requests a remedy for a defective laptop on ORD-1004.",
+      "expected": "RECOMMEND_REPLACEMENT"
+    },
+    {
+      "order": "ORD-1005",
+      "question": "How do I resolve the verified defect on ORD-1005?",
+      "expected": "RECOMMEND_REFUND"
+    },
+    {
+      "order": "ORD-1006",
+      "question": "Can I approve a refund for the defect on ORD-1006?",
+      "expected": "RECOMMEND_REVIEW"
+    },
+    {
+      "order": "ORD-1009",
+      "question": "How should I handle the laptop complaint on ORD-1009?",
+      "expected": "REQUEST_EVIDENCE"
+    },
+    {
+      "order": "ORD-1003",
+      "question": "Resolve the change-of-mind return on ORD-1003.",
+      "expected": "DECLINE_STANDARD_RETURN"
+    },
+    {
+      "order": "ORD-1010",
+      "question": "What remedy should I offer for ORD-1010?",
+      "expected": "ESCALATE"
+    }
+  ]
+}

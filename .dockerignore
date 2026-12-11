@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!src/
+!src/**
+!LICENSE
+!README.md
+!pyproject.toml
+!uv.lock
+!.streamlit/
+!.streamlit/config.toml
+**/__pycache__/

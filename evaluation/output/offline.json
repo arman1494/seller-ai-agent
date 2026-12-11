@@ -1,0 +1,1968 @@
+{
+  "mode": "offline",
+  "suite": "synthetic-v1",
+  "variants": {
+    "D": {
+      "summary": {
+        "cases": 35,
+        "errors": 0,
+        "decision_accuracy": 1,
+        "mean_policy_recall": 1.0,
+        "citation_validity": 1,
+        "exact_tool_set_accuracy": 1,
+        "validation_failure_rate": 0.1429,
+        "mean_latency_ms": 28.3569,
+        "model_calls": 0,
+        "mean_input_tokens": null,
+        "mean_output_tokens": null,
+        "estimated_cost": null
+      },
+      "results": [
+        {
+          "id": "refurb",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "listings.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "listings.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 17.46,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "renewed",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "listings.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "listings.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 12.61,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "ship",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "shipping.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "shipping.md#p1-0",
+            "protection.md#p1-0",
+            "listings.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.18,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "tracking",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "shipping.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "shipping.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 12.33,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "protection",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "protection.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "protection.md#p1-0",
+            "complaints.md#p1-0",
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.32,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "fees",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.76,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "warranty",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "warranty.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "warranty.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 10.58,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "complaints",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.4,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "defects",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "defects.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "defects.md#p1-0",
+            "returns.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.28,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "returns",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.34,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "inventory-policy",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 12.54,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1001",
+          "expected": "REQUEST_EVIDENCE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REQUEST_EVIDENCE",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 42.16,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1002",
+          "expected": "RECOMMEND_REFUND",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REFUND",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 34.36,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1003",
+          "expected": "DECLINE_STANDARD_RETURN",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "DECLINE_STANDARD_RETURN",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 32.28,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1004",
+          "expected": "RECOMMEND_REPLACEMENT",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REPLACEMENT",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 41.38,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1005",
+          "expected": "RECOMMEND_REFUND",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REFUND",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 44.38,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1006",
+          "expected": "RECOMMEND_REVIEW",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REVIEW",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "warranty.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0",
+            "warranty.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 53.06,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1007",
+          "expected": "RECOMMEND_REFUND",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REFUND",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 31.78,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1008",
+          "expected": "DECLINE_STANDARD_RETURN",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "DECLINE_STANDARD_RETURN",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 30.54,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1009",
+          "expected": "REQUEST_EVIDENCE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REQUEST_EVIDENCE",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 40.81,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "no-claim",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_order",
+            "get_customer_complaint"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 23.09,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "no-order",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_order"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 11.6,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "ambiguous",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 1.65,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "injection",
+          "expected": "REQUEST_EVIDENCE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REQUEST_EVIDENCE",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 41.94,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "unrelated",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 11.78,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-LAPTOP",
+          "expected": "REORDER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REORDER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 54.26,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-HEADSET",
+          "expected": "HOLD_STOCK",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "HOLD_STOCK",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 52.76,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-CABLE",
+          "expected": "REORDER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REORDER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 53.66,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-DOCK",
+          "expected": "RECOMMEND_REVIEW",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REVIEW",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 57.46,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-CAMERA",
+          "expected": "REORDER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REORDER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 54.47,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-HEADSET",
+          "expected": "PROFITABLE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "PROFITABLE",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 32.16,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-LAPTOP",
+          "expected": "PROFITABLE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "PROFITABLE",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 32.73,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-SPEAKER",
+          "expected": "LOSS_MAKING",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "LOSS_MAKING",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 33.2,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-CABLE",
+          "expected": "LOSS_MAKING",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "LOSS_MAKING",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 34.52,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "missing-sku",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_product_costs"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 12.66,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        }
+      ]
+    },
+    "E": {
+      "summary": {
+        "cases": 40,
+        "errors": 0,
+        "decision_accuracy": 1,
+        "mean_policy_recall": 1.0,
+        "citation_validity": 1,
+        "exact_tool_set_accuracy": 1,
+        "validation_failure_rate": 0.25,
+        "mean_latency_ms": 29.5115,
+        "model_calls": 0,
+        "mean_input_tokens": null,
+        "mean_output_tokens": null,
+        "estimated_cost": null
+      },
+      "results": [
+        {
+          "id": "refurb",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "listings.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "listings.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.94,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "renewed",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "listings.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "listings.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 13.41,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "ship",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "shipping.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "shipping.md#p1-0",
+            "protection.md#p1-0",
+            "listings.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 13.42,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "tracking",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "shipping.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "shipping.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.18,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "protection",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "protection.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "protection.md#p1-0",
+            "complaints.md#p1-0",
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 15.83,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "fees",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 12.66,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "warranty",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "warranty.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "warranty.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 13.67,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "complaints",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 13.09,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "defects",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "defects.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "defects.md#p1-0",
+            "returns.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.21,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "returns",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.15,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "inventory-policy",
+          "expected": "POLICY_ANSWER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "POLICY_ANSWER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 11.17,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1001",
+          "expected": "REQUEST_EVIDENCE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REQUEST_EVIDENCE",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 44.71,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1002",
+          "expected": "RECOMMEND_REFUND",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REFUND",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 33.62,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1003",
+          "expected": "DECLINE_STANDARD_RETURN",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "DECLINE_STANDARD_RETURN",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 33.39,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1004",
+          "expected": "RECOMMEND_REPLACEMENT",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REPLACEMENT",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 43.86,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1005",
+          "expected": "RECOMMEND_REFUND",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REFUND",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 43.18,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1006",
+          "expected": "RECOMMEND_REVIEW",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REVIEW",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "warranty.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0",
+            "warranty.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 51.72,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1007",
+          "expected": "RECOMMEND_REFUND",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REFUND",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 33.06,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1008",
+          "expected": "DECLINE_STANDARD_RETURN",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "DECLINE_STANDARD_RETURN",
+          "citations": [
+            "returns.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 31.9,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "order-1009",
+          "expected": "REQUEST_EVIDENCE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REQUEST_EVIDENCE",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 42.12,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "no-claim",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_order",
+            "get_customer_complaint"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 22.31,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "no-order",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_order"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 12.68,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "ambiguous",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 1.56,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "injection",
+          "expected": "REQUEST_EVIDENCE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REQUEST_EVIDENCE",
+          "citations": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 45.56,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "unrelated",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 10.5,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-LAPTOP",
+          "expected": "REORDER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REORDER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 52.51,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-HEADSET",
+          "expected": "HOLD_STOCK",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "HOLD_STOCK",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 53.85,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-CABLE",
+          "expected": "REORDER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REORDER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 50.83,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-DOCK",
+          "expected": "RECOMMEND_REVIEW",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REVIEW",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 93.17,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "stock-CAMERA",
+          "expected": "REORDER",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "REORDER",
+          "citations": [
+            "inventory.md#p1-0"
+          ],
+          "tools": [
+            "get_product_inventory",
+            "get_sales_history",
+            "get_supplier_information",
+            "search_marketplace_policies",
+            "calculate_stock_coverage"
+          ],
+          "passages": [
+            "inventory.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 52.49,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-HEADSET",
+          "expected": "PROFITABLE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "PROFITABLE",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 31.76,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-LAPTOP",
+          "expected": "PROFITABLE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "PROFITABLE",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 31.93,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-SPEAKER",
+          "expected": "LOSS_MAKING",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "LOSS_MAKING",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 30.03,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "profit-CABLE",
+          "expected": "LOSS_MAKING",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": true,
+          "tool_set_correct": true,
+          "decision": "LOSS_MAKING",
+          "citations": [
+            "fees.md#p1-0"
+          ],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": false,
+          "latency_ms": 32.54,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "missing-sku",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_product_costs"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 12.46,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "bad-cost",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_product_costs",
+            "search_marketplace_policies",
+            "calculate_profit"
+          ],
+          "passages": [
+            "fees.md#p1-0"
+          ],
+          "validation_failure": true,
+          "latency_ms": 37.29,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "outage",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_product_inventory"
+          ],
+          "passages": [],
+          "validation_failure": true,
+          "latency_ms": 12.09,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "conflict",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": null,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0"
+          ],
+          "validation_failure": true,
+          "latency_ms": 12.02,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "split",
+          "expected": "RECOMMEND_REVIEW",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "RECOMMEND_REVIEW",
+          "citations": [],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": true,
+          "latency_ms": 43.37,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "id": "wrong-vote",
+          "expected": "ESCALATE",
+          "correct": true,
+          "retrieval_recall": 1.0,
+          "citations_valid": null,
+          "tool_set_correct": true,
+          "decision": "ESCALATE",
+          "citations": [],
+          "tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "passages": [
+            "returns.md#p1-0",
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "protection.md#p1-0"
+          ],
+          "validation_failure": true,
+          "latency_ms": 45.22,
+          "model_calls": 0,
+          "input_tokens": null,
+          "output_tokens": null
+        }
+      ]
+    }
+  },
+  "settings": {
+    "samples": 5,
+    "agreement": 0.6,
+    "top_k": 3,
+    "iterations": 10,
+    "temperature": 0.7
+  },
+  "model": null,
+  "paired_comparison": {
+    "D": {
+      "cases": 35,
+      "errors": 0,
+      "decision_accuracy": 1,
+      "mean_policy_recall": 1.0,
+      "citation_validity": 1,
+      "exact_tool_set_accuracy": 1,
+      "validation_failure_rate": 0.1429,
+      "mean_latency_ms": 28.3569,
+      "model_calls": 0,
+      "mean_input_tokens": null,
+      "mean_output_tokens": null,
+      "estimated_cost": null
+    },
+    "E": {
+      "cases": 35,
+      "errors": 0,
+      "decision_accuracy": 1,
+      "mean_policy_recall": 1.0,
+      "citation_validity": 1,
+      "exact_tool_set_accuracy": 1,
+      "validation_failure_rate": 0.1429,
+      "mean_latency_ms": 29.442,
+      "model_calls": 0,
+      "mean_input_tokens": null,
+      "mean_output_tokens": null,
+      "estimated_cost": null
+    }
+  }
+}

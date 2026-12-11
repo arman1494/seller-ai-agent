@@ -1,0 +1,196 @@
+{
+  "notice": "Synthetic demonstration data. All prices and per-unit costs are EUR. Snapshot sales period is 30 days.",
+  "orders": [
+    {
+      "id": "ORD-1001",
+      "days_since_delivery": 35,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": true,
+        "verified": false,
+        "preference": "refund",
+        "description": "Unit shuts down during use.",
+        "evidence": null
+      }
+    },
+    {
+      "id": "ORD-1002",
+      "days_since_delivery": 12,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": false,
+        "verified": false,
+        "preference": "refund",
+        "description": "Buyer changed their mind.",
+        "evidence": null
+      }
+    },
+    {
+      "id": "ORD-1003",
+      "days_since_delivery": 45,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": false,
+        "verified": false,
+        "preference": "refund",
+        "description": "Buyer changed their mind.",
+        "evidence": null
+      }
+    },
+    {
+      "id": "ORD-1004",
+      "days_since_delivery": 55,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": true,
+        "verified": true,
+        "preference": "replacement",
+        "description": "Unit shuts down during use.",
+        "evidence": "Verified diagnostic report"
+      }
+    },
+    {
+      "id": "ORD-1005",
+      "days_since_delivery": 90,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": true,
+        "verified": true,
+        "preference": "refund",
+        "description": "Unit shuts down during use.",
+        "evidence": "Verified diagnostic report"
+      }
+    },
+    {
+      "id": "ORD-1006",
+      "days_since_delivery": 91,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": true,
+        "verified": true,
+        "preference": "refund",
+        "description": "Unit shuts down during use.",
+        "evidence": "Verified diagnostic report"
+      }
+    },
+    {
+      "id": "ORD-1007",
+      "days_since_delivery": 30,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": false,
+        "verified": false,
+        "preference": "refund",
+        "description": "Buyer changed their mind.",
+        "evidence": null
+      }
+    },
+    {
+      "id": "ORD-1008",
+      "days_since_delivery": 31,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": false,
+        "verified": false,
+        "preference": "refund",
+        "description": "Buyer changed their mind.",
+        "evidence": null
+      }
+    },
+    {
+      "id": "ORD-1009",
+      "days_since_delivery": 18,
+      "price": 1200,
+      "sku": "LAPTOP",
+      "complaint": {
+        "defect": true,
+        "verified": false,
+        "preference": "replacement",
+        "description": "Unit shuts down during use.",
+        "evidence": null
+      }
+    },
+    {
+      "id": "ORD-1010",
+      "days_since_delivery": 10,
+      "price": 1200,
+      "sku": "LAPTOP"
+    }
+  ],
+  "products": [
+    {
+      "sku": "LAPTOP",
+      "stock": 12,
+      "sold": 60,
+      "period_days": 30,
+      "lead_days": 10,
+      "price": 1200,
+      "cost": 820,
+      "shipping": 22,
+      "ads": 44
+    },
+    {
+      "sku": "HEADSET",
+      "stock": 32,
+      "sold": 30,
+      "period_days": 30,
+      "lead_days": 7,
+      "price": 99,
+      "cost": 48,
+      "shipping": 7,
+      "ads": 12
+    },
+    {
+      "sku": "CABLE",
+      "stock": 0,
+      "sold": 15,
+      "period_days": 30,
+      "lead_days": 4,
+      "price": 12,
+      "cost": 5,
+      "shipping": 3,
+      "ads": 4
+    },
+    {
+      "sku": "DOCK",
+      "stock": 15,
+      "sold": 0,
+      "period_days": 30,
+      "lead_days": 14,
+      "price": 80,
+      "cost": 54,
+      "shipping": 8,
+      "ads": 7
+    },
+    {
+      "sku": "CAMERA",
+      "stock": 13,
+      "sold": 30,
+      "period_days": 30,
+      "lead_days": 10,
+      "price": 200,
+      "cost": 130,
+      "shipping": 15,
+      "ads": 20
+    },
+    {
+      "sku": "SPEAKER",
+      "stock": 25,
+      "sold": 30,
+      "period_days": 30,
+      "lead_days": 7,
+      "price": 49,
+      "cost": 38,
+      "shipping": 7,
+      "ads": 8
+    }
+  ]
+}

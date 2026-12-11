@@ -1,0 +1,102 @@
+[
+  {
+    "decision": "REQUEST_EVIDENCE",
+    "recovery": {
+      "attempts": [
+        {
+          "number": 1,
+          "candidate": "REJECT_REFUND",
+          "validation_errors": [
+            "Missing required evidence: defects.md."
+          ],
+          "new_tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "new_sources": [
+            "returns.md#p1-0"
+          ],
+          "elapsed_ms": 69.07,
+          "model_calls": 0,
+          "failure": "INCOMPLETE_RETRIEVAL",
+          "reflection": {
+            "failure_type": "INCOMPLETE_RETRIEVAL",
+            "root_cause": "Missing required evidence: defects.md.",
+            "failed_decision": "REJECT_REFUND",
+            "corrective_lesson": "Retrieve the missing reviewed policies before deciding the case.",
+            "suggested_queries": [
+              "defective product exception verified fault remedy",
+              "customer complaint evidence photo diagnostic report"
+            ],
+            "missing_evidence": [
+              "defects.md",
+              "complaints.md"
+            ],
+            "next_action": "RETRIEVE_MORE_EVIDENCE",
+            "retryable": true
+          }
+        },
+        {
+          "number": 2,
+          "candidate": "REQUEST_EVIDENCE",
+          "validation_errors": [],
+          "new_tools": [
+            "search_marketplace_policies",
+            "search_marketplace_policies"
+          ],
+          "new_sources": [
+            "defects.md#p1-0",
+            "complaints.md#p1-0"
+          ],
+          "elapsed_ms": 33.12,
+          "model_calls": 0,
+          "failure": null,
+          "reflection": null
+        }
+      ],
+      "loaded_lessons": [],
+      "saved_lessons": [
+        "35e5d3cb-3580-48fc-b552-61bb8235286d"
+      ],
+      "memory_status": "active",
+      "stop_reason": null,
+      "additional_model_calls": 0,
+      "additional_latency_ms": 42.46
+    }
+  },
+  {
+    "decision": "RECOMMEND_REPLACEMENT",
+    "recovery": {
+      "attempts": [
+        {
+          "number": 1,
+          "candidate": "RECOMMEND_REPLACEMENT",
+          "validation_errors": [],
+          "new_tools": [
+            "get_order",
+            "get_customer_complaint",
+            "search_marketplace_policies"
+          ],
+          "new_sources": [
+            "defects.md#p1-0",
+            "complaints.md#p1-0",
+            "returns.md#p1-0"
+          ],
+          "elapsed_ms": 55.4,
+          "model_calls": 0,
+          "failure": null,
+          "reflection": null
+        }
+      ],
+      "loaded_lessons": [
+        "35e5d3cb-3580-48fc-b552-61bb8235286d"
+      ],
+      "saved_lessons": [],
+      "memory_status": "active",
+      "stop_reason": null,
+      "additional_model_calls": 0,
+      "additional_latency_ms": 0.0
+    }
+  }
+]

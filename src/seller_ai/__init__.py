@@ -1,0 +1,1 @@
+"""SellerAI synthetic marketplace assistant."""
